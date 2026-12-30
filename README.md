@@ -20,7 +20,7 @@ An interactive, 3-page dark-mode Power BI dashboard analyzing Netflix Global Top
 ### 1. Global Pulse
 High-level overview tracking total titles, views, repeat hit rate, and #1 global hits alongside monthly watch-time trends and the Top 10 most-watched titles (*Bridgerton* leading the 2024 lineup). Includes synced `Release Year` and `Format` button slicers.
 
-![Global Pulse](Global_Pulse.png)
+![Global Pulse](Global-Pulse.png)
 
 ### 2. Binge-O-Meter
 Compares staying power across **Film** vs. **TV Show** using custom retention tiers (`1-Week Debut`, `Multi-Week`, `Sustained Hit`, `Mega-Hit`) paired with a runtime-versus-views scatter plot for Top 50 titles.
@@ -30,7 +30,7 @@ Compares staying power across **Film** vs. **TV Show** using custom retention ti
 ### 3. Hall of Fame & Title Finder
 Ranks #1 global winners by total weeks in the Top 10 (*Bridgerton* at **22 weeks / 201.4M views**, *Carry-On* at **132.0M views**) alongside a live text search bar so users can look up any title's peak rank, streak, and views instantly.
 
-![Hall of Fame](Hall_of_Fame.png)
+![Hall of Fame](Hall-of-Fame.png)
 
 ---
 
